@@ -81,8 +81,7 @@ src/main/java/com/dashboard/finance
 ├── model
 ├── repository
 ├── security
-├── service
-└── util
+└── service
 ```
 
 ---
